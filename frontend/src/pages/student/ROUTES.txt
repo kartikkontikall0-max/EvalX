@@ -1,0 +1,17 @@
+Add these imports to AppRoutes.jsx:
+import StudentDashboard from "../pages/student/StudentDashboard";
+import StudentExams from "../pages/student/StudentExams";
+import StudentResults from "../pages/student/StudentResults";
+import StudentRevaluation from "../pages/student/StudentRevaluation";
+
+Add inside the protected /student route:
+<Route path="dashboard" element={<StudentDashboard />} />
+<Route path="exams" element={<StudentExams />} />
+<Route path="results" element={<StudentResults />} />
+<Route path="revaluation" element={<StudentRevaluation />} />
+
+Expected backend endpoints:
+GET /student/exams
+GET /student/results
+POST /revaluation/apply
+GET /revaluation/my-requests

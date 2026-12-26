@@ -1,0 +1,5 @@
+html { scroll-behavior: smooth; width: 100%; max-width: 100%; overflow-x: clip; }
+body, #root { width: 100%; max-width: 100%; overflow-x: clip; }
+a { color: inherit; }
+.MuiTableContainer-root { border-radius: 14px !important; max-width: 100%; }
+.MuiTableRow-root:hover { background: rgba(79,70,229,.025); }

@@ -1,0 +1,93 @@
+# Environment & Secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+!backend/.env.example
+
+# Database Dumps, Backups & Local Databases
+*.sql
+!backend/schema.sql
+!backend/migrations/*.sql
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# Legacy Backups & Local Helper Scripts
+*_backup*
+backend/app_backup.py
+backend/ai_engine_torch_backup.py
+backend/database-*.py
+backend/fix_passwords.py
+
+# Uploaded Academic Files, Student Answer Sheets, Diagrams & Reports
+backend/uploads/
+backend/reports/
+reports/
+ANTIGRAVITY_LIVE_DEMO_2026/
+OCR_EXTRACTION_TEST_DOCUMENTS/
+OCR_Test_Documents/
+
+# Large Binary Model Weights & Local Runtimes
+backend/models/*.onnx
+backend/bin/
+*.onnx
+*.gguf
+*.pt
+*.pth
+*.bin
+*.exe
+*.dll
+*.safetensors
+*.pkl
+
+# Credentials, Certificates & Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*credentials*.json
+*service_account*.json
+
+# Internal Local Audit Docs (may reference local machine paths)
+ACCURACY_AUDIT.md
+AI_EVALUATION_ENGINE.md
+COMPLETE_ARCHITECTURE.md
+PERFORMANCE_AUDIT.md
+PROJECT_OVERVIEW.md
+UPGRADE_ROADMAP.md
+
+# Python Environments & Caches
+backend/.venv/
+backend/venv/
+backend/venv_spyder_backup/
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Node & Frontend Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs, Temp, Sandbox & OS / IDE Artifacts
+*.log
+*.tmp
+backend/logs/
+ocr_research_sandbox/
+.github/modernize/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
